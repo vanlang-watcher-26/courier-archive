@@ -1,2 +1,2 @@
 # courier-archive
-Lưu trữ tín hiệu và hồ sơ điểm hẹn — Midnight Courier 2026.
+Hồ sơ và tọa độ điểm hẹn đã bị tiêu hủy. Không còn gì ở đây cả.
